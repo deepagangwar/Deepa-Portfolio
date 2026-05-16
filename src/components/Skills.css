@@ -1,0 +1,55 @@
+.skills {
+  background: linear-gradient(180deg, transparent, rgba(167, 139, 250, 0.03), transparent);
+}
+
+.skills__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.skills__card--frontend {
+  border-color: rgba(103, 232, 249, 0.15);
+}
+
+.skills__card--backend {
+  border-color: rgba(167, 139, 250, 0.15);
+}
+
+.skills__card {
+  padding: 1.75rem;
+}
+
+.skills__card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.skills__icon {
+  font-size: 1.25rem;
+}
+
+.skills__card h3 {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.skills__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+@media (max-width: 1024px) {
+  .skills__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .skills__grid {
+    grid-template-columns: 1fr;
+  }
+}

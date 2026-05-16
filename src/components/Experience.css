@@ -1,0 +1,141 @@
+.experience__timeline {
+  position: relative;
+  padding-left: 2rem;
+}
+
+.experience__timeline::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(180deg, var(--accent), var(--accent-2), transparent);
+  border-radius: 2px;
+}
+
+.experience__item {
+  position: relative;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.experience__marker {
+  position: absolute;
+  left: -2rem;
+  top: 2.25rem;
+  width: 12px;
+  height: 12px;
+  margin-left: -5px;
+  background: var(--bg);
+  border: 2px solid var(--accent);
+  border-radius: 50%;
+  box-shadow: 0 0 12px var(--accent-glow);
+}
+
+.experience__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.experience__header h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.experience__company {
+  color: var(--accent);
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.experience__location {
+  color: var(--text-muted);
+  font-weight: 400;
+}
+
+.experience__stacks {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin-bottom: 1.25rem;
+}
+
+.experience__stack-label {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.45rem;
+}
+
+.experience__stack--fe .experience__stack-label {
+  color: #67e8f9;
+}
+
+.experience__stack--be .experience__stack-label {
+  color: #a78bfa;
+}
+
+.experience__stack--tools .experience__stack-label {
+  color: var(--text-dim);
+}
+
+.experience__stack-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.experience__period {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-dim);
+  padding: 0.35rem 0.85rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.experience__highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.experience__highlights li {
+  position: relative;
+  padding-left: 1.25rem;
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.experience__highlights li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 600px) {
+  .experience__timeline {
+    padding-left: 1.25rem;
+  }
+
+  .experience__marker {
+    left: -1.25rem;
+  }
+
+  .experience__item {
+    padding: 1.5rem;
+  }
+}
